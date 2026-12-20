@@ -25,10 +25,10 @@ User.init(
           len: [6],
           },
     },
-    // isAdmin: {
-    //   type: Sequelize.DataTypes.BOOLEAN,
-    //   default: false,
-    // },
+    isAdmin: {
+      type: Sequelize.DataTypes.BOOLEAN,
+      default: false,
+    },
     first_name: {
       type: db.Sequelize.DataTypes.STRING
     },

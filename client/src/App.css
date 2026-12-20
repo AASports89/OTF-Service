@@ -65,10 +65,12 @@
   color: whitesmoke;
   font-weight: bold;
   width: 30%;
+  margin-left: 1%;
   border: none;
 }
 
 #admin-btn:hover {
+  cursor: pointer;
   color: #058f23;
   transition: all 0.3s ease-in-out;
   background-color: transparent;
@@ -83,6 +85,21 @@
 }
 
 #register:hover {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  background-color: transparent;
+  color: #058f23;
+}
+
+#dash {
+  color: whitesmoke;
+  font-weight: bold;
+  width: 30%;
+  margin-left: 1%;
+  border: none;
+}
+
+#dash:hover {
   cursor: pointer;
   transition: all 0.3s ease-in-out;
   background-color: transparent;

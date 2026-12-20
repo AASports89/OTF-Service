@@ -7,7 +7,7 @@ import nav_logo from '../images/nav_logo.svg';
 const year = new Date().getFullYear();
 
 const HomePage = () => {
-  
+
   return (
       <Container>
         <header>
@@ -16,13 +16,13 @@ const HomePage = () => {
               <img id="mini-mart-logo" src={nav_logo} class="d-inline-block" />
                 <b>On The Fly Vehicle Service™</b>
           </a>
-            <Link id='' className="btn btn-primary" to={'/profile'}>
+            <Link id='dash' className="btn btn-primary" to={'/profile'}>
               Dashboard
             </Link>
-            <Link to={'/'} id="logout" type="button" to='/logout' className="btn btn-danger">
+            <Link to={'/'} id="logout" type="button" className="btn btn-danger">
               <i className="fa-solid fa-lock fa-lg"></i> Logout
             </Link>
-          <Link to={'/login'} type="button" id="admin-btn" className="btn btn-primary">
+          <Link id="admin-btn" to={'/login'} type="button" className="btn btn-primary">
             <i className="fa-solid fa-user"></i> Login
           </Link>
           <Link to={'/register'} type="button" id="register" className="btn btn-primary">

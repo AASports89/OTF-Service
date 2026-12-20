@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "main": "server.js",
   "type": "module",
-    "proxy": "http://192.168.1.8:3000/",
   "homepage": "https://aasports89.github.io/OTF-Service/",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",

@@ -120,10 +120,10 @@
 //                 <div className="input-group mb-3" id="vehicle">
 //                     <input value={vehicle_model} id="vehicle_model" className="form-control border rounded" placeholder="Model" name="vehicle_model" type="text" required/>
 //                 </div>
-//                 <div className="card-title" id="vehicle-info"><i id="driver_icon" className="fa-solid fa-calendar-days"></i> | <b>Service Appointment Date & Time</b> | <i id="driver_icon" className="fa-solid fa-calendar-days"></i></div>
-//                 <div className="input-group" id="appointment">
-//                     <input value={scheduled_time} id="scheduled_time" type="datetime-local" className="form-control border rounded" placeholder="01/01/2026" name="scheduled_time" required/>
-//                 </div>
+                // <div className="card-title" id="vehicle-info"><i id="driver_icon" className="fa-solid fa-calendar-days"></i> | <b>Service Appointment Date & Time</b> | <i id="driver_icon" className="fa-solid fa-calendar-days"></i></div>
+                // <div className="input-group" id="appointment">
+                //     <input value={scheduled_time} id="scheduled_time" type="datetime-local" className="form-control border rounded" placeholder="01/01/2026" name="scheduled_time" required/>
+                // </div>
 //                 <div className="card-title"><i id="driver_icon" className="fa-regular fa-id-card"></i> | <b>Client Info.</b> | <i id="driver_icon" className="fa-regular fa-id-card"></i></div>
 //                 <div className="input-group mb-3" id="client">
 //                     <input value={client_first_name} id="client_first_name" className="form-control" placeholder="First Name" name="client_first_name" type="text" required/>
