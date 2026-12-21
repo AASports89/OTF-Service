@@ -191,6 +191,7 @@
   transition: all 0.3s ease-in-out;
   color: rgb(207, 2, 2);
   border: solid #D22222;
+  background-color: transparent;
 }
 
 #alert {
@@ -588,9 +589,22 @@ transition: all 0.3s ease-in-out;
 }
 
 @media (min-width: 600px) {
-  .header {grid-area: 1 / span 6;}
-  #login-modal {grid-area: 2 / span 1;}
-  #register-modal {grid-area: 2 / span 4;}
-  #dash-table {grid-area: 2 / span 1;}
-  .footer {grid-area: 3 / span 6;}
+  .header {
+    grid-area: 1 / span 6;
+  }
+  .btn-btn-primary {
+    width: 20%;
+  }
+  #login-modal {
+    grid-area: 2 / span 1;
+  }
+  #register-modal {
+    grid-area: 2 / span 4;
+  }
+  #dash-table {
+    grid-area: 2 / span 1;
+  }
+  .footer {
+    grid-area: 3 / span 6;
+  }
 }
